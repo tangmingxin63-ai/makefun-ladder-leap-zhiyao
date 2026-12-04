@@ -3,6 +3,12 @@
 A small, complete, original word game that runs in desktop Chrome from static
 files — no install, no network, no build step.
 
+![competition](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)
+![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/tangmingxin63-ai/makefun-ladder-leap-zhiyao/rank.svg)
+![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/tangmingxin63-ai/makefun-ladder-leap-zhiyao/reward.svg)
+
+Built for the [Build a Word Game People Want to Play](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) bounty on make.fun ($100 in USDC).
+
 ## The game
 
 Turn one word into another, one letter at a time. Each step must be a real
