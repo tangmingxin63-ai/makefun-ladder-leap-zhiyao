@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladder Leap — a word ladder game</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="stage" data-screen="title">
+  <header id="hud" hidden>
+    <div class="hud-logo">🪜 LADDER LEAP</div>
+    <div class="hud-items">
+      <span id="hud-round"></span>
+      <span id="hud-score"></span>
+      <span id="hud-streak"></span>
+      <span id="hud-time"></span>
+      <span id="hud-best"></span>
+    </div>
+  </header>
+
+  <section id="screen-title" class="screen">
+    <h1>🪜 LADDER LEAP</h1>
+    <p class="tagline">Turn one word into another, one letter at a time — and leap two when the rung lets you.</p>
+    <div class="howto">
+      <h2>HOW TO PLAY</h2>
+      <ol>
+        <li><b>Climb the ladder:</b> every step changes <b>ONE</b> letter and must be a real word.<br>
+          <span class="example">HAND → BAND → BOND → FONT → FOOT</span></li>
+        <li><b>⚡ LEAP rungs:</b> every 3rd rung lets you change <b>TWO</b> letters at once — the shortcut that beats par.</li>
+        <li><b>Green tiles</b> already match the target in that spot. <b>H</b> buys a clue (−15), <b>U</b> steps back.</li>
+      </ol>
+      <p class="howto-foot">5 rounds · par ladders · faster + at par = bigger score · best score saved in this browser</p>
+    </div>
+    <button class="big-btn" data-action="enter">▶&nbsp; START CLIMBING</button>
+    <p id="title-best" class="title-best"></p>
+    <p class="controls">Type letters or tap the keyboard · ENTER to step · U undo · H hint</p>
+  </section>
+
+  <section id="screen-play" class="screen" hidden>
+    <div class="play-grid">
+      <div class="ladder-col">
+        <div id="ladder"></div>
+      </div>
+      <div class="side-col">
+        <div class="puzzle-card">
+          <div class="puzzle-words"><span id="puzzle-start"></span><span class="arrow">→</span><span id="puzzle-target"></span></div>
+          <div class="puzzle-meta"><span id="puzzle-par"></span><span id="puzzle-steps"></span><span id="puzzle-hints"></span></div>
+          <p id="leap-note" class="leap-note"></p>
+          <p id="hint-clue" class="hint-clue"></p>
+        </div>
+        <div id="message" class="message" data-kind="info"></div>
+        <div id="keyboard"></div>
+        <div class="action-row">
+          <button class="btn" data-action="undo">↩ UNDO (U)</button>
+          <button class="btn" data-action="hint">💡 HINT (H) −15</button>
+          <button class="btn primary" data-action="enter">ENTER ↵</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-round" class="screen overlay" hidden>
+    <div class="panel">
+      <h2 id="round-title"></h2>
+      <p id="round-words" class="panel-words"></p>
+      <div id="round-breakdown" class="breakdown"></div>
+      <button class="big-btn" data-action="enter">NEXT ROUND ▶</button>
+    </div>
+  </section>
+
+  <section id="screen-over" class="screen overlay" hidden>
+    <div class="panel">
+      <h2>GAME OVER</h2>
+      <div class="over-grade"><span id="over-grade"></span></div>
+      <p id="over-line" class="over-line"></p>
+      <div class="over-total">TOTAL&nbsp; <span id="over-total"></span></div>
+      <p id="over-best" class="over-best"></p>
+      <div id="over-rounds" class="breakdown"></div>
+      <button class="big-btn" data-action="enter">↻&nbsp; CLIMB AGAIN</button>
+    </div>
+  </section>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
